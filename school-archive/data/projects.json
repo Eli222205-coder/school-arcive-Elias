@@ -1,0 +1,33 @@
+{
+  "projects": [
+    {
+      "id": "beispiel-01",
+      "schoolYear": "2026/27",
+      "subject": "Informatik",
+      "date": "2026-12-27",
+      "title": "Beispiel: C++ Taschenrechner",
+      "description": "Ein kleines Konsolenprojekt zum Üben von Variablen, Eingaben und Rechenoperationen. Diesen Beispiel-Eintrag durch eine echte Schularbeit ersetzen.",
+      "status": "Beispiel",
+      "tags": [
+        "C++",
+        "Konsolenprogramm",
+        "Programmierung"
+      ],
+      "files": []
+    },
+    {
+      "id": "beispiel-02",
+      "schoolYear": "2026/27",
+      "subject": "Physik",
+      "date": "2026-11-10",
+      "title": "Beispiel: Versuchsprotokoll",
+      "description": "Platzhalter für ein Versuchsprotokoll mit Fragestellung, Durchführung, Beobachtung und Auswertung.",
+      "status": "Beispiel",
+      "tags": [
+        "Versuch",
+        "Protokoll"
+      ],
+      "files": []
+    }
+  ]
+}

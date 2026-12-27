@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Schulisches Portfolio und Projektarchiv von Elias.">
+  <meta name="theme-color" content="#0b1020">
+  <title>School Archive — Elias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="School Archive Startseite">
+      <span class="brand-mark">E<span>.</span></span>
+      <span>school<span class="brand-muted">archive</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a class="active" href="#projekte">Projekte</a>
+      <a href="#ueber">Über das Archiv</a>
+    </nav>
+    <a class="top-cta" href="#projekte">Archiv öffnen <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> DIGITALES SCHULPORTFOLIO</div>
+        <h1>Arbeiten.<br><span>Dokumentieren.</span><br>Weiterdenken.</h1>
+        <p class="hero-text">Eine Sammlung schulischer Projekte, Präsentationen und Ausarbeitungen – geordnet nach Schuljahr, Fach und Datum.</p>
+        <a class="primary-button" href="#projekte">Projekte entdecken <span>↓</span></a>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-top"><span class="panel-dot"></span><span class="panel-dot"></span><span class="panel-dot"></span><span class="panel-label">ARCHIVE / OVERVIEW</span></div>
+        <div class="panel-content">
+          <div class="panel-kicker">DEIN SCHULARCHIV</div>
+          <div class="panel-big">01<span>—</span>∞</div>
+          <div class="panel-caption">Ideen festhalten. Fortschritt sichtbar machen.</div>
+          <div class="panel-line"></div>
+          <div class="panel-stats">
+            <div><strong id="hero-project-count">0</strong><small>Projekte</small></div>
+            <div><strong id="hero-year-count">0</strong><small>Schuljahre</small></div>
+            <div><strong id="hero-subject-count">0</strong><small>Fächer</small></div>
+          </div>
+        </div>
+        <div class="panel-watermark">E / SA</div>
+      </div>
+    </section>
+
+    <section class="archive-section" id="projekte">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">DAS ARCHIV</div>
+          <h2>Alle Projekte<span class="blue-dot">.</span></h2>
+          <p class="section-subtitle">Durchsuche die Arbeiten nach Schuljahr, Fach oder Zeitraum.</p>
+        </div>
+        <div class="result-count"><span id="result-count">0</span> EINTRÄGE</div>
+      </div>
+
+      <div class="filters">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="search" type="search" placeholder="Projekt suchen …" autocomplete="off">
+          <kbd>⌘ K</kbd>
+        </label>
+        <label class="select-wrap"><span>Schuljahr</span>
+          <select id="year-filter"><option value="">Alle Schuljahre</option></select>
+        </label>
+        <label class="select-wrap"><span>Fach</span>
+          <select id="subject-filter"><option value="">Alle Fächer</option></select>
+        </label>
+        <label class="select-wrap"><span>Sortierung</span>
+          <select id="sort-filter">
+            <option value="newest">Neueste zuerst</option>
+            <option value="oldest">Älteste zuerst</option>
+            <option value="title">Titel A–Z</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="active-filters" id="active-filters"></div>
+      <div id="project-groups" class="project-groups" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <div class="empty-icon">⌕</div>
+        <h3>Keine Projekte gefunden</h3>
+        <p>Ändere deine Suche oder setze die Filter zurück.</p>
+        <button id="reset-filters" class="text-button">Filter zurücksetzen ↗</button>
+      </div>
+    </section>
+
+    <section class="about-section" id="ueber">
+      <div class="about-icon">E<span>.</span></div>
+      <div>
+        <div class="eyebrow">ÜBER DIESES ARCHIV</div>
+        <h2>Ein Ort für<br>schulische Ergebnisse.</h2>
+      </div>
+      <p>Dieses Portfolio dokumentiert ausgewählte Arbeiten aus verschiedenen Fächern und Schuljahren. Es wird fortlaufend ergänzt und chronologisch gepflegt.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">E<span>.</span></span><span>school<span class="brand-muted">archive</span></span></a>
+    <span>Ein persönliches Schulportfolio · <span id="current-year"></span></span>
+    <a href="#top" class="back-top">Zurück nach oben ↑</a>
+  </footer>
+
+  <dialog id="project-dialog" class="project-dialog">
+    <button class="dialog-close" id="dialog-close" aria-label="Schließen">×</button>
+    <div class="dialog-meta" id="dialog-meta"></div>
+    <h2 id="dialog-title"></h2>
+    <p id="dialog-description"></p>
+    <div id="dialog-tags" class="tag-list"></div>
+    <div id="dialog-files" class="dialog-files"></div>
+  </dialog>
+  <script src="js/app.js"></script>
+</body>
+</html>
